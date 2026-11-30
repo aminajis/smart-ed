@@ -40,24 +40,23 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['btn_daftar'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign In - SMART ED Apotek Bintang Surya</title>
+    <title>Daftar - SMART ED Klinik BTH</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/smart-ed/style.css"> 
+    <link rel="stylesheet" href="/smart-ed/style.css">
 </head>
 <body>
 
     <div class="login-container">
         <div class="left-panel">
             <div class="brand-top">
-                <img src="logo-icon.png" alt="Icon" class="logo-img">
+                <img src="/smart-ed/assets/img/logo-klinik-bth.png" alt="Logo Klinik BTH" class="logo-img">
                 <div>
-                    <strong>SMART ED APOTEK</strong><br>
-                    <span>BINTANG SURYA</span>
+                    <strong>SMART ED KLINIK BTH</strong>
                 </div>
             </div>
 
             <div class="branding-text">
-                <h1>Akurasi Data Apotek</h1>
+                <h1>Akurasi Data Klinik</h1>
                 <p>Kelola stok dan pantau masa kadaluarsa dengan sistem yang presisi</p>
             </div>
         </div>

@@ -9,7 +9,7 @@ $create_setting_profile = "CREATE TABLE IF NOT EXISTS setting_profile (
     jabatan VARCHAR(100) DEFAULT '',
     email VARCHAR(150) DEFAULT '',
     sipa VARCHAR(100) DEFAULT '',
-    nama_apotek VARCHAR(150) DEFAULT 'Apotek Bintang Surya',
+    nama_apotek VARCHAR(150) DEFAULT 'Klinik BTH',
     telp_apotek VARCHAR(50) DEFAULT '',
     alamat_apotek TEXT,
     password_akun VARCHAR(255) DEFAULT '',
@@ -74,9 +74,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt = mysqli_prepare($conn, 'UPDATE setting_profile SET nama_apotek=?, telp_apotek=?, alamat_apotek=? WHERE id=1');
         mysqli_stmt_bind_param($stmt, 'sss', $nama_apotek, $telp_apotek, $alamat_apotek);
         if (mysqli_stmt_execute($stmt)) {
-            $pesan_sukses = 'Konfigurasi identitas apotek berhasil disimpan.';
+            $pesan_sukses = 'Konfigurasi identitas Klinik BTH berhasil disimpan.';
         } else {
-            $pesan_gagal = 'Gagal menyimpan data apotek: ' . mysqli_error($conn);
+            $pesan_gagal = 'Gagal menyimpan data Klinik BTH: ' . mysqli_error($conn);
         }
 
     } elseif ($tab === 'keamanan') {
@@ -125,7 +125,7 @@ $user_nama    = $data_db['nama_lengkap'] ?: ($_SESSION['nama_lengkap'] ?? 'Admin
 $user_jabatan = $data_db['jabatan'] ?: 'Apoteker Utama & Manajer Operasional';
 $user_email   = $data_db['email'] ?: '';
 $user_sipa    = $data_db['sipa'] ?: '';
-$nama_apotek   = $data_db['nama_apotek'] ?: 'Apotek Bintang Surya';
+$nama_apotek   = $data_db['nama_apotek'] ?: 'Klinik BTH';
 $telp_apotek   = $data_db['telp_apotek'] ?: '';
 $alamat_apotek = $data_db['alamat_apotek'] ?: '';
 $stok_min      = (int)($data_db['stok_min'] ?? 20);
@@ -225,10 +225,10 @@ $ed_alert      = (int)($data_db['ed_alert'] ?? 3);
                 <button type="submit" class="btn-save">Simpan Perubahan</button>
 
             <?php elseif($tab == 'sistem'): ?>
-                <div class="content-section-title">Konfigurasi Identitas Apotek</div>
+                <div class="content-section-title">Konfigurasi Identitas Klinik BTH</div>
                 <div class="form-row">
                     <div class="form-group">
-                        <label>Nama Unit Bisnis / Apotek</label>
+                        <label>Nama Klinik</label>
                         <input type="text" name="nama_apotek" value="<?= htmlspecialchars($nama_apotek) ?>" required>
                     </div>
                     <div class="form-group">
@@ -240,7 +240,7 @@ $ed_alert      = (int)($data_db['ed_alert'] ?? 3);
                     <label>Alamat Fisik Legal</label>
                     <textarea name="alamat_apotek" rows="3" required><?= htmlspecialchars($alamat_apotek) ?></textarea>
                 </div>
-                <button type="submit" class="btn-save">Simpan Data Apotek</button>
+                <button type="submit" class="btn-save">Simpan Data Klinik</button>
 
             <?php elseif($tab == 'keamanan'): ?>
                 <div class="content-section-title">Kredensial Akun</div>

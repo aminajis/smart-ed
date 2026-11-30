@@ -20,7 +20,7 @@ $stok_menipis = (int)mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS 
     
     <div style="margin-bottom: 30px;">
         <h2 style="margin: 0; color: #1e293b; font-weight: 700;">Ringkasan Operasional</h2>
-        <p style="margin: 5px 0 0; color: #64748b; font-size: 14px;">Status inventaris terkini untuk Apotek Bintang Surya.</p>
+        <p style="margin: 5px 0 0; color: #64748b; font-size: 14px;">Status inventaris terkini untuk Klinik BTH.</p>
     </div>
 
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-bottom: 40px;">

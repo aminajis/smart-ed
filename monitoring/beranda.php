@@ -20,7 +20,7 @@ if (!isset($_SESSION['login']) || $_SESSION['login'] !== true) {
 <div class="dashboard-layout">
     <nav class="sidebar">
         <div class="brand-area">
-            <h2>Apotek Bintang Surya</h2>
+            <h2>Klinik BTH</h2>
             <p>Smart ED System</p>
         </div>
         
@@ -58,7 +58,7 @@ if (!isset($_SESSION['login']) || $_SESSION['login'] !== true) {
         <main class="content">
             <div class="mb-4">
                 <h1 style="font-size: 26px; font-weight: 700;">Selamat Datang, Admin!</h1>
-                <p style="color: var(--text-muted);">Pantau kondisi stok apotek Anda hari ini.</p>
+                <p style="color: var(--text-muted);">Pantau kondisi stok Klinik BTH hari ini.</p>
             </div>
 
             <div class="stats-grid">

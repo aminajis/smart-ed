@@ -18,7 +18,7 @@ mysqli_query($conn, "CREATE TABLE IF NOT EXISTS setting_profile (
     id INT PRIMARY KEY,
     nama_lengkap VARCHAR(100) DEFAULT '', jabatan VARCHAR(100) DEFAULT '',
     email VARCHAR(150) DEFAULT '', sipa VARCHAR(100) DEFAULT '',
-    nama_apotek VARCHAR(150) DEFAULT 'Apotek Bintang Surya',
+    nama_apotek VARCHAR(150) DEFAULT 'Klinik BTH',
     telp_apotek VARCHAR(50) DEFAULT '', alamat_apotek TEXT,
     password_akun VARCHAR(255) DEFAULT '', stok_min INT DEFAULT 20, ed_alert INT DEFAULT 3
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
@@ -28,7 +28,7 @@ mysqli_query($conn, 'ALTER TABLE setting_profile ADD COLUMN IF NOT EXISTS last_e
 // Ambil pengaturan profil
 $profile = mysqli_fetch_assoc(mysqli_query($conn, 'SELECT email, nama_apotek, ed_alert FROM setting_profile WHERE id=1')) ?: [];
 $ed_alert = max(1, (int)($profile['ed_alert'] ?? 3));
-$nama_apotek = $profile['nama_apotek'] ?: 'Apotek Bintang Surya';
+$nama_apotek = $profile['nama_apotek'] ?: 'Klinik BTH';
 $recipient_profile = trim($profile['email'] ?? '');
 
 $mail = new PHPMailer(true);
@@ -54,7 +54,7 @@ try {
         ],
     ];
 
-    $mail->setFrom($smtp_user, 'SMART-ED Apotek');
+    $mail->setFrom($smtp_user, 'SMART-ED Klinik BTH');
 
     if ($recipient_profile === '') {
         throw new Exception('Alamat email penerima belum tersedia pada setting_profile email (id=1).');

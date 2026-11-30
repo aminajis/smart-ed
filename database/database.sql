@@ -78,7 +78,7 @@ CREATE TABLE `setting_profile` (
   `jabatan` varchar(100) DEFAULT '',
   `email` varchar(150) DEFAULT '',
   `sipa` varchar(100) DEFAULT '',
-  `nama_apotek` varchar(150) DEFAULT 'Apotek Bintang Surya',
+  `nama_apotek` varchar(150) DEFAULT 'Klinik BTH',
   `telp_apotek` varchar(50) DEFAULT '',
   `alamat_apotek` text DEFAULT NULL,
   `password_akun` varchar(255) DEFAULT '',
@@ -92,7 +92,7 @@ CREATE TABLE `setting_profile` (
 --
 
 INSERT INTO `setting_profile` (`id`, `nama_lengkap`, `jabatan`, `email`, `sipa`, `nama_apotek`, `telp_apotek`, `alamat_apotek`, `password_akun`, `stok_min`, `ed_alert`, `last_email_sent`) VALUES
-(1, 'muhammad azis', 'Apoteker Utama & Manajer Operasional', 'amin665@smk.belajar.id', '', 'Apotek Bintang Surya', '', NULL, '', 20, 3, '2026-11-26 17:23:33');
+(1, 'muhammad azis', 'Apoteker Utama & Manajer Operasional', 'amin665@smk.belajar.id', '', 'Klinik BTH', '', NULL, '', 20, 3, '2026-11-26 17:23:33');
 
 -- --------------------------------------------------------
 

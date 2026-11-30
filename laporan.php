@@ -50,7 +50,7 @@ $stok_keluar = (int)$keluar['stok'];
 </style>
 
 <div class="report-page">
-<div class="print-head"><h2>APOTEK BINTANG SURYA</h2><h3>LAPORAN REKAPITULASI INVENTARIS &amp; MONITORING ED</h3><small>Tanggal cetak: <?= date('d/m/Y H:i') ?></small></div>
+<div class="print-head"><img src="/smart-ed/assets/img/logo-klinik-bth.png" alt="Logo Klinik BTH" style="width:70px;height:70px;object-fit:contain"><h2>KLINIK BTH</h2><h3>LAPORAN REKAPITULASI INVENTARIS &amp; MONITORING ED</h3><small>Tanggal cetak: <?= date('d/m/Y H:i') ?></small></div>
 
 <div class="report-header"><div><h1>Laporan Rekapitulasi</h1><p>Data ringkasan inventaris dan stok farmasi periode berjalan.</p></div></div>
 
@@ -79,7 +79,7 @@ $stok_keluar = (int)$keluar['stok'];
 </tbody></table>
 <div class="pagination"><span style="margin-right:auto;color:#64748b;font-size:12px;padding:7px">Halaman <?= $page ?> dari <?= $total_pages ?></span><?php for($i=1;$i<=$total_pages;$i++){ ?><a class="<?= $i==$page?'active':'' ?>" href="/smart-ed/laporan.php?tgl_awal=<?= urlencode($tgl_awal) ?>&tgl_akhir=<?= urlencode($tgl_akhir) ?>&page=<?= $i ?>"><?= $i ?></a><?php } ?></div>
 </div>
-<div class="signature-block"><div style="width:260px;text-align:center"><strong>Apoteker Penanggung Jawab</strong><br><br><br><span>________________________</span></div></div>
+<div class="signature-block"><div style="width:260px;text-align:center"><strong>Penanggung Jawab Klinik</strong><br><br><br><span>________________________</span></div></div>
 </div>
 
 <?php include __DIR__ . '/includes/footer.php'; ?>

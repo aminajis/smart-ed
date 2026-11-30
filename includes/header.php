@@ -32,7 +32,7 @@ $active_pengaturan = strpos($request_uri, '/smart-ed/pengaturan.php') === 0;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SMART ED - Apotek Bintang Surya</title>
+    <title>SMART ED - Klinik BTH</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -84,9 +84,12 @@ $active_pengaturan = strpos($request_uri, '/smart-ed/pengaturan.php') === 0;
 <body>
     <div class="dashboard-container">
         <aside class="sidebar">
-            <div style="padding: 30px 25px;">
-                <strong style="font-size: 18px; color: #1e293b; display: block;">Apotek Bintang Surya</strong>
-                <span style="font-size: 10px; color: #94a3b8; font-weight: 700; letter-spacing: 1px;">SMART ED</span>
+            <div style="padding: 30px 25px; display:flex; align-items:center; gap:12px;">
+                <img src="/smart-ed/assets/img/logo-klinik-bth.png" alt="Logo Klinik BTH" style="width:44px;height:44px;object-fit:contain">
+                <div>
+                    <strong style="font-size: 18px; color: #1e293b; display: block;">Klinik BTH</strong>
+                    <span style="font-size: 10px; color: #94a3b8; font-weight: 700; letter-spacing: 1px;">SMART ED</span>
+                </div>
             </div>
             
             <nav style="flex: 1;">

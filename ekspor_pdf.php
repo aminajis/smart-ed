@@ -27,6 +27,7 @@ $total_rows = mysqli_num_rows($sql_data);
         .btn-download:hover { background: #059669; }
         .print-area { background: white; padding: 50px; border-radius: 4px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); max-width: 210mm; margin: 0 auto; }
         .print-header { text-align: center; margin-bottom: 20px; border-bottom: 3px double #000; padding-bottom: 15px; position: relative; }
+        .print-header .kop-logo { width: 70px; height: 70px; object-fit: contain; display: block; margin: 0 auto 8px; }
         .print-header h2 { margin: 0; font-size: 22px; text-transform: uppercase; letter-spacing: 0.5px; }
         .print-header p { margin: 4px 0 0; font-size: 12px; color: #334155; }
         .print-meta-time { position: absolute; right: 0; bottom: 5px; font-size: 11px; font-style: italic; color: #475569; }
@@ -65,7 +66,8 @@ $total_rows = mysqli_num_rows($sql_data);
 
     <div class="print-area">
         <div class="print-header">
-            <h2>Apotek Bintang Surya</h2>
+            <img src="/smart-ed/assets/img/logo-klinik-bth.png" alt="Logo Klinik BTH" class="kop-logo">
+            <h2>Klinik BTH</h2>
             <p>Jl. Raya Utama No. 123, Kota Banjarsari | Telp: (021) 8888-xxxx</p>
             <h3 style="margin-top:15px; margin-bottom:0; font-size: 14px;">LAPORAN DATA INVENTARIS OBAT MUTASI</h3>
             <?php if(!empty($tgl_mulai)): ?>
